@@ -1,0 +1,3 @@
+note: paired (x, y) matching for raster scatters runs with --gpu (or add it on the CPU with --matchers ordered,sorted,trend,paired)
+1 files -> /home/dan/Dropbox/AAA_METASCIENCE_OBSERVATORY/forensic_metascience_papers/rng_europepmc_screen/10.7717--peerj.21022/PeerJ-2026-PMC13034870-10.7717--peerj.21022-segmentation-times/screen/out_R_mm with 1 workers (deep)
+[  484.8s] 1/1 clean=1

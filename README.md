@@ -10,6 +10,10 @@
 
 Hongqing Zhu, Zhihui Chen, Jianbo Zhang, Moran Yang, Kangchen Gu, Wenxia Bao, Yinlai Du, Sihui Hou, Wenjun Yao. "Application of adaptive deep learning-based automatic segmentation in radiomics model for preoperative WHO/ISUP grading of clear cell renal cell carcinoma: a retrospective comparative study with manual segmentation". *PeerJ* 14, e21022 (2026). DOI: [10.7717/peerj.21022](https://doi.org/10.7717/peerj.21022). Europe PMC: [PMC13034870](https://europepmc.org/article/PMC/PMC13034870).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 Supplemental Information 4 (`peerj-14-21022-s004.xlsx`, sheet "Time comparison": `Case`, `Manual segmentation(min)`, `Automatic segmentation(min)`, 30 rows) is described as: "Raw data. Clinical data = Case clinical baseline data. DICE = Similarity of pre-trained nnunet model segmentation of in-house tumor CT images. Time comparison = Time spent on automatic vs. manual segmentation." The sheet is transcribed in `PeerJ-2026-PMC13034870-10.7717--peerj.21022-segmentation-times.csv`.
@@ -180,7 +184,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding statement). "This study has received funding from the University Natural Science Research Project of Anhui Province (2024AH050796) and the Research Fund of the Anhui Institute of Translational Medicine (2021zhyx-C45). The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
